@@ -1,0 +1,23 @@
+[
+  {
+    "id": "1",
+    "text": "Learn React useState",
+    "completed": false,
+    "priority": "high",
+    "createdAt": "2026-02-16T00:00:00.000Z"
+  },
+  {
+    "id": "2",
+    "text": "Build Express API",
+    "completed": false,
+    "priority": "medium",
+    "createdAt": "2026-02-16T00:00:00.000Z"
+  },
+  {
+    "id": "3",
+    "text": "Set up Pino logging",
+    "completed": true,
+    "priority": "low",
+    "createdAt": "2026-02-16T00:00:00.000Z"
+  }
+]
